@@ -23,3 +23,4 @@ obj/
 .env*
 Thumbs.db
 Desktop.ini
+dist/

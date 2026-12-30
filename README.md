@@ -4,6 +4,10 @@
 
 **Unofficial Windows x64 controller for the DJI Mic Mini receiver and Mic Mini 2 transmitters.** Built with C# and WPF. Run `build.cmd` on Windows to create the standalone app. UI language: Simplified Chinese.
 
+**[下载 Windows x64 单文件版](https://github.com/Bodada798/dji-mic-mini-control/releases/latest/download/MicMini.exe)** · [正式版 ZIP 与 SHA-256 校验值](https://github.com/Bodada798/dji-mic-mini-control/releases/latest)
+
+下载后运行 `MicMini.exe` 即可，无需安装。程序未做代码签名。请从本仓库的 Releases 下载，使用 PowerShell `Get-FileHash .\MicMini.exe -Algorithm SHA256` 与同一版本的 `SHA256SUMS.txt` 核对后运行。
+
 ![控制面板预览：使用模拟数据，非真实设备信息](docs/preview.png)
 
 ## 支持范围
@@ -72,6 +76,10 @@
 | `src/Audio.cs`、`src/ChargeMute.cs` | Windows 音频端点、收音测试与静音策略 |
 | `src/Main.xaml`、`src/Panel.cs` | 界面与交互 |
 | `src/Tests.cs` | 离线测试 |
+
+## 构建发布包
+
+在 Windows PowerShell 中运行 `./scripts/package.ps1 -Tag v1.0.0` 即可先跑离线测试，再生成版本化的可执行文件、包含使用说明和许可证的 ZIP、SHA-256 清单。输出目录为 `dist/v1.0.0/`。省略标签生成不发布的 snapshot 构建。
 
 ## 参考与许可
 
