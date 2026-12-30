@@ -1,0 +1,25 @@
+# Build outputs, local test captures and private diagnostics
+*.exe
+*.dll
+*.pdb
+*.obj
+*.log
+*.user
+*.zip
+*.wav
+*.mp3
+*.m4a
+*.txt
+*.jpg
+!src/devices.jpg
+*.jpeg
+*.png
+!docs/preview.png
+diagnostics/
+.vs/
+.vscode/
+bin/
+obj/
+.env*
+Thumbs.db
+Desktop.ini
