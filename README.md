@@ -81,6 +81,8 @@
 
 在 Windows PowerShell 中运行 `./scripts/package.ps1 -Tag v1.0.0` 即可先跑离线测试，再生成版本化的可执行文件、包含使用说明和许可证的 ZIP、SHA-256 清单。输出目录为 `dist/v1.0.0/`。省略标签生成不发布的 snapshot 构建。
 
+[GitHub Actions](https://github.com/Bodada798/dji-mic-mini-control/actions/workflows/windows.yml) 在分支推送、Pull Request 和手动运行时执行测试并上传构建产物，保留 14 天，不创建正式版。维护者推送新的稳定标签（例如 `git tag v1.0.1` 后执行 `git push origin v1.0.1`）时，工作流在测试通过后校验产物并创建 GitHub Release。只允许发布作业写入仓库。
+
 ## 参考与许可
 
 - [DJI Mic Control 协议文档](https://github.com/ShadowBitBasher/DJI-Mic-Control/blob/9ba76880807a71d4eaba74c785dbee186a98f43b/PROTOCOL.md)（Unlicense）
